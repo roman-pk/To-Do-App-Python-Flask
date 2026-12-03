@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "bootstrap5/form.html" import render_form %}
+
+{% block content %}
+<div class="auth-bg">
+  <div class="hero-overlay"></div>
+  <div class="container position-relative z-1 py-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8 col-lg-6 col-xl-5">
+        <div class="card glass-panel border-0 text-body p-4 p-md-5">
+          <div class="text-center mb-4">
+            <i class="fa-solid fa-right-to-bracket fs-1 text-primary mb-3"></i>
+            <h2 class="fw-bold">Welcome Back</h2>
+            <p class="text-secondary">Log in to manage your tasks.</p>
+          </div>
+
+          {{ render_form(form, novalidate=True, button_map={"submit": "primary
+          w-100 rounded-pill mt-3 py-2 fw-bold"}) }}
+
+          <div class="text-center mt-4 pt-3 border-top border-secondary-subtle">
+            <p class="small mb-0">Don't have an account? <a
+                href="{{ url_for('main.register') }}"
+                class="text-primary text-decoration-none fw-bold">Sign up</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
