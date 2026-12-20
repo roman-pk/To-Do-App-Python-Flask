@@ -8,7 +8,6 @@ A modern, beautifully designed productivity application built with Python and Fl
   <img alt="OrganizeIt preview" src="docs/preview-dark.webp" />
 </picture>
 
-**Live demo:** [todo.the-whiz.dev](https://todo.the-whiz.dev)
 
 ## Features
 
